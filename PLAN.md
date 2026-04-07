@@ -18,9 +18,9 @@ Produce a runnable benchmark harness that compares multiple search policies on r
 
 ## Language Choice
 
-Use Python 3.12 for the benchmark harness, evaluators, logging, and command wrappers.
+Use Python 3 for the benchmark harness, evaluators, logging, and command wrappers.
 
-Python is the best fit here because it gives us:
+It is the best fit here because it gives us:
 
 1. Fast iteration for experiment design and replay
 2. Strong subprocess support for `rg`, `git`, `fzf`, and custom shell tools
@@ -427,13 +427,12 @@ Also persist detailed step logs separately as JSONL for replay and debugging.
 Use this directory layout.
 
 ```text
-benchmark/
-  tasks/
-  repos/
-  prompts/
-  results/
-  analysis/
-  scripts/
+tasks/
+repos/
+prompts/
+results/
+analysis/
+scripts/
 src/
   benchmark/
     runner.py

@@ -18,7 +18,7 @@ If implementation details are unclear, extend the plan rather than improvising i
 
 ## Preferred Language
 
-Use Python 3.12 for benchmark code, scripts, schemas, and analysis unless the user explicitly asks for something else.
+Use Python 3 for benchmark code, scripts, schemas, and analysis unless the user explicitly asks for something else.
 
 If a production-grade fuzzy search binary is later needed, it may be implemented separately in Go or Rust, but the benchmark harness should remain in Python unless there is a strong reason to change it.
 
@@ -55,13 +55,12 @@ When implementing the fuzzy search path:
 Unless the user directs otherwise, use this structure:
 
 ```text
-benchmark/
-  tasks/
-  repos/
-  prompts/
-  results/
-  analysis/
-  scripts/
+tasks/
+repos/
+prompts/
+results/
+analysis/
+scripts/
 src/
   benchmark/
 tests/
@@ -81,4 +80,4 @@ Do not add broad or slow checks before there is enough code to justify them.
 
 ## Documentation Updates
 
-If you change schemas, metrics, prompt contracts, or result formats, update [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/PLAN.md) in the same change.
+If you change schemas, metrics, prompt contracts, or result formats, update [PLAN.md](file://PLAN.md) in the same change.
