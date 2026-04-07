@@ -12,9 +12,18 @@ The benchmark is for autonomous agents, not humans. Keep all designs, interfaces
 
 ## Source Of Truth
 
-Follow [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/PLAN.md) for experiment scope, schemas, metrics, and decision criteria.
+Follow [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/PLAN.md) for experiment scope, schemas, metrics, prompt constraints, and decision criteria.
 
 If implementation details are unclear, extend the plan rather than improvising incompatible structures.
+
+Use [CHECKLIST.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/CHECKLIST.md) for the detailed week-by-week implementation checklist and execution tracking.
+
+Treat the files as follows:
+
+1. `PLAN.md` is the stable specification and canonical source of truth.
+2. `CHECKLIST.md` operationalizes the plan into concrete implementation steps and quality gates.
+3. `CHECKLIST.md` must not contradict `PLAN.md`.
+4. If schemas, metrics, prompt contracts, result formats, milestone ordering, or decision rules change, update `PLAN.md` first and then sync `CHECKLIST.md` in the same change.
 
 ## Preferred Language
 
@@ -80,4 +89,4 @@ Do not add broad or slow checks before there is enough code to justify them.
 
 ## Documentation Updates
 
-If you change schemas, metrics, prompt contracts, or result formats, update [PLAN.md](file://PLAN.md) in the same change.
+If you change schemas, metrics, prompt contracts, result formats, milestone ordering, or decision rules, update [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/PLAN.md) first and sync [CHECKLIST.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/CHECKLIST.md) in the same change.

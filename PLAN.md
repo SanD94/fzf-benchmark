@@ -16,6 +16,21 @@ Produce a runnable benchmark harness that compares multiple search policies on r
 4. Price
 5. Search efficiency metrics such as first-hit time and read amplification
 
+## Execution Tracking
+
+Use [CHECKLIST.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/CHECKLIST.md) for the detailed week-by-week implementation checklist and execution tracking.
+
+`PLAN.md` remains the canonical source of truth for:
+
+1. Experiment scope
+2. Schemas and answer contracts
+3. Metrics and decision criteria
+4. Experimental arms and prompt constraints
+
+`CHECKLIST.md` must operationalize this plan and must not contradict it.
+
+If schemas, metrics, prompt contracts, result formats, or milestone ordering change, update `PLAN.md` first and then sync `CHECKLIST.md` in the same change.
+
 ## Language Choice
 
 Use Python 3 for the benchmark harness, evaluators, logging, and command wrappers.
