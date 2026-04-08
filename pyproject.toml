@@ -1,0 +1,9 @@
+[project]
+name = "fzf-benchmark"
+version = "0.1.0"
+description = "Agent-only benchmark comparing fuzzy search vs exact search for code navigation"
+requires-python = ">=3.13"
+dependencies = ["pydantic>=2.0"]
+
+[tool.uv]
+dev-dependencies = ["pytest"]

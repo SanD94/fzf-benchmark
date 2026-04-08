@@ -21,14 +21,14 @@ Follow `PLAN.md` when there is any ambiguity. Do not treat this file as an alter
 
 ## Week 1: Freeze The Spec
 
-- [ ] Create the Python project skeleton described in [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/PLAN.md): `tasks/`, `repos/`, `prompts/`, `results/`, `analysis/`, `scripts/`, `src/benchmark/`, and `tests/`.
-- [ ] Implement the core schema module first in `src/benchmark/schemas.py`.
-- [ ] Define the task schema with at least: `task_id`, `repo_id`, `category`, `question`, `expected_answer`, and `evaluation`.
-- [ ] Support the benchmark categories listed in the plan: definition-to-usage, usage-to-definition, partial-name recovery, cross-file call-chain tracing, and alias-or-indirection resolution.
-- [ ] Encode machine-checkable ground truth for every task: canonical definitions, canonical usages or endpoints, acceptable alternates, and strict evaluation mode.
-- [ ] Freeze the structured final answer contract as JSON, not free-form prose.
-- [ ] Freeze evaluator modes: `path_line_match`, `set_match`, `trace_match`, and `semantic_slot_match`.
-- [ ] Freeze the run logging schema before broader implementation so later tooling can rely on stable fields.
+- [x] Create the Python project skeleton described in [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/PLAN.md): `tasks/`, `repos/`, `prompts/`, `results/`, `analysis/`, `scripts/`, `src/benchmark/`, and `tests/`.
+- [x] Implement the core schema module first in `src/benchmark/schemas.py`.
+- [x] Define the task schema with at least: `task_id`, `repo_id`, `category`, `question`, `expected_answer`, and `evaluation`.
+- [x] Support the benchmark categories listed in the plan: definition-to-usage, usage-to-definition, partial-name recovery, cross-file call-chain tracing, and alias-or-indirection resolution.
+- [x] Encode machine-checkable ground truth for every task: canonical definitions, canonical usages or endpoints, acceptable alternates, and strict evaluation mode.
+- [x] Freeze the structured final answer contract as JSON, not free-form prose.
+- [x] Freeze evaluator modes: `path_line_match`, `set_match`, `trace_match`, and `semantic_slot_match`.
+- [x] Freeze the run logging schema before broader implementation so later tooling can rely on stable fields.
 - [ ] Document any schema or contract change back in [PLAN.md](file:///Users/aslinurdulgar/projects/playground/opencode-playground/fuzzy-benchmark/PLAN.md) before coding around it.
 
 ## Week 2: Build The Search Tool Prototype
